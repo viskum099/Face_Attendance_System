@@ -1,0 +1,23 @@
+# Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local helper scripts not used in the published source
+*.bat
+/lesson*.py
+
+# Local database, biometric samples, trained models, and attendance records
+/data/
+/dataset/
+/images/
+/trainer/
+/attendance/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db-*
+.streamlit/secrets.toml
+
